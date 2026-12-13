@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com
+    repoURL: https://github.com/yuji1660/my-app-argocd
     targetRevision: main
     path: charts/my-app
     helm:
@@ -14,7 +14,7 @@ spec:
         - values.yaml
         - values-prod.yaml
   destination:
-    server: https://default.svc
+    server: https://kubernetes.default.svc
     namespace: prod
   syncPolicy:
     syncOptions:
