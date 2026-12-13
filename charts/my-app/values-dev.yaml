@@ -1,6 +1,5 @@
 replicaCount: 1
 appEnv: "dev"
-
 image:
   repository: ghcr.io/YOUR_USERNAME/my-app
-  tag: "initial"
+  tag: "1bfa9d8"
