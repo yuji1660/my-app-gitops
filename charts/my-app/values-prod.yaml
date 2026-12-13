@@ -3,4 +3,4 @@ appEnv: "prod"
 
 image:
   repository: ghcr.io/yuji1660/my-app
-  tag: "initial"
+  tag: "1bfa9d8"
